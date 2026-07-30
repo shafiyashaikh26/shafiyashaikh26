@@ -62,4 +62,10 @@ A web-based management system designed to simplify stationery shop operations.
 
 Feel free to explore my repositories and connect with me!
 
+💼 **LinkedIn:** [My LinkedIn](https://www.linkedin.com/in/shafiya-shaikh-6b92362b4)
+
+🐙 **GitHub:** [shafiyashaikh26](https://github.com/shafiyashaikh26)
+
+📧 **Email:** ss1634972@gmail.com.com
+
 ⭐ If you find my projects useful, consider giving them a star.
