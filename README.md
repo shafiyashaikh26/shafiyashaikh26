@@ -41,7 +41,7 @@
 
 ### 🚀 Featured Project
 
-#### 📚 Stationary Shop Management System
+#### 📚 Stationery Shop Management System
 
 A web-based management system designed to simplify stationery shop operations.
 
