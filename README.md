@@ -1,16 +1,65 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Shafiya Shaikh</h1>
 
-<!--
-**shafiyashaikh26/shafiyashaikh26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">MCA Student | Full-Stack Developer | Lifelong Learner</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  <em>Passionate about building practical web applications and learning new technologies.</em>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👩‍💻 About Me
+
+- 🎓 MCA Student
+- 💻 Interested in Full-Stack Web Development
+- 🌱 Currently learning and improving my development skills
+- 🚀 Building real-world projects using PHP, JavaScript & MySQL
+- 📚 Interested in software development and database management
+- 💡 Always curious to learn something new
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend**
+  
+`HTML` `CSS` `JavaScript`
+
+**Backend**
+
+`PHP`
+
+**Database**
+
+`MySQL`
+
+**Tools**
+
+`Git` `GitHub` `VS Code` `XAMPP`
+
+---
+
+### 🚀 Featured Project
+
+#### 📚 Stationary Shop Management System
+
+A web-based management system designed to simplify stationery shop operations.
+
+**Features include:**
+
+- 👨‍💼 Admin Management
+- 👥 Customer Management
+- 📦 Inventory Management
+- 🛒 Product Management
+- 🧾 Order Management
+- 📊 Shop Management
+
+**Built with:** PHP • HTML • CSS • JavaScript • MySQL
+
+---
+
+### 🤝 Connect With Me
+
+Feel free to explore my repositories and connect with me!
+
+⭐ If you find my projects useful, consider giving them a star.
